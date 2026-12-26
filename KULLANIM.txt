@@ -1,0 +1,40 @@
+KELİME ODAK 7.1 — MANJARO KDE
+
+YENİ ÖZELLİKLER
+Okuma ayarları, Süre planla ve İstatistikler üst çubuktadır.
+Ctrl+Sol ile cümle başına dön. Çift sütunu PDF açmadan önce seç.
+Ayrıntılar için README.md dosyasına bak.
+Kalan ve toplam süre hızla birlikte değişir. Noktalama dahil, molalar hariçtir.
+Hız kaydedilir. Metnin sonunda Baştan oku düğmesi görünür.
+
+KİTAPLIK VE BELGE OKUMA
+1) Kitaplık: üstteki Kitaplık düğmesine tıkla. Daha önce açtığın kitaplar,
+   varsa kapakları, dosya türü, son okuma zamanı ve okuma yüzdesi listelenir.
+   Çift tıklayarak kaldığın yerden açabilirsin. Kitaplar yerel disktedir.
+2) Dipnot ve kaynakça ayıklama: "Dipnot ve kaynakçayı atla (deneysel)" kutusu.
+   PDF'de yazı puntoları, dipnotun sayfadaki yeri ve dipnot işaretlerinden
+   yararlanır. Akademik kaynakça başlıklarından sonra okunan satırları atlayabilir.
+   EPUB'da dipnot/referans bölümü HTML işaretlerini tanımaya çalışır.
+   Her belgede %100 doğru çalışmaz! İçerik kaybı fark edersen kapat ve yeniden aç.
+3) OCR: "Taranmış PDF için OCR" kutusu. Normal metin çıkarılamayan sayfalarda
+   Tesseract kullanır (Türkçe ve İngilizce). Birçok taranmış sayfa yavaş olabilir.
+   OCR ile işlenmiş dipnotlarda yazı boyutu bilgisi olmadığından dipnot ayıklama
+   daha az güvenilirdir.
+
+ÖNCEKİ ÖZELLİKLER
+- PDF/EPUB/TXT/MD dosyalarını açma, sürükle-bırak
+- PDF sayfa numarası, EPUB tahmini sayfa, sayfaya gitme
+- Önceki/aktif/sonraki kelime; tercihi kaydetme
+- Hız kontrolü, seans: 2, 5, 10 dakika veya Sonsuz
+- Seans sonunda hatırlama notu, notlar ve okuma ilerlemesi
+
+KURULUM
+ZIP'i aç, kelime-odak klasöründeki kur.sh dosyasını çalıştır:
+  bash kur.sh
+
+Mevcut KDE kısayolu güncellenir, ikinci kısayol eklenmez.
+Veriler ~/.local/share/kelime-odak/ilerleme.json dosyasında saklanır.
+Hata kaydı ~/.local/state/kelime-odak/hata.log dosyasında.
+
+Uygulama MIT lisanslıdır; üçüncü taraf OCR ve PDF araçlarının lisansları ayrıdır.
+TXT veya EPUB dosyaları kitaplıktan kaldırılırsa diskteki asıl dosyalar silinmez.
